@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İyi ki doğdun Ikra 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. ENVELOPE INTRO -->
+<section id="intro">
+  <p class="hint">Ikra, senin için küçük bir sürprizim var 💌</p>
+  <div class="envelope" id="envelope" tabindex="0" role="button" aria-label="Zarfı aç">
+    <div class="paper"><span>İyi ki doğdun<br>sevgilim 💖</span></div>
+    <div class="back"></div>
+    <div class="flap"></div>
+    <div class="front"></div>
+    <div class="seal">❤</div>
+  </div>
+  <p class="hint small">zarfa dokun ve aç</p>
+</section>
+
+<!-- MAIN SITE -->
+<main id="site" class="hidden">
+  <button id="music" aria-label="Müziği aç/kapat">🎵</button>
+  <div id="hearts"></div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <p class="script small-title">Bugün senin özel günün</p>
+    <h1>İyi ki doğdun,<br><span id="name">Ikra</span> 🎉</h1>
+    <div class="photo-frame">
+      <img src="images/ikra 1.jpeg" alt="Ikra" onerror="this.parentElement.classList.add('nophoto')">
+      <div class="placeholder">📸<br>Ikra'nın fotoğrafı<br><b>images/ikra.jpg</b> dosyasına</div>
+    </div>
+    <p class="sub">Dünyamın en güzel kızı bir yaş daha büyüdü, bir yaş daha güzelleşti.</p>
+    <a href="#cake" class="btn">Kutlayalım 🎂</a>
+  </header>
+
+  <!-- CAKE -->
+  <section id="cake" class="section">
+    <h2 class="script">Bir dilek tut ✨</h2>
+    <p>Gözlerini kapat, güzel bir dilek tut, sonra mumlara dokun.</p>
+    <svg id="cakeSvg" viewBox="0 0 300 280" width="320" aria-label="Mumlu doğum günü pastası">
+      <ellipse cx="150" cy="262" rx="130" ry="12" fill="#f3c6d8"/>
+      <rect x="40" y="170" width="220" height="90" rx="14" fill="#ffc2d9"/>
+      <path d="M40 190q18 22 36 0t36 0 36 0 36 0 36 0 40 0v-20H40z" fill="#fff"/>
+      <rect x="70" y="105" width="160" height="70" rx="12" fill="#ffd9e8"/>
+      <path d="M70 125q16 20 32 0t32 0 32 0 32 0 32 0v-20H70z" fill="#fff"/>
+      <circle cx="95" cy="215" r="6" fill="#ff7aa8"/><circle cx="150" cy="225" r="6" fill="#b79cff"/>
+      <circle cx="205" cy="215" r="6" fill="#ff7aa8"/><circle cx="120" cy="148" r="5" fill="#ff7aa8"/>
+      <circle cx="180" cy="148" r="5" fill="#b79cff"/>
+      <g class="candle" data-i="0"><rect x="105" y="70" width="10" height="36" rx="3" fill="#8fd3ff"/><path class="flame" d="M110 48c10 10 8 20 0 20s-10-10 0-20z" fill="#ffb627"/></g>
+      <g class="candle" data-i="1"><rect x="145" y="64" width="10" height="42" rx="3" fill="#ff9ec4"/><path class="flame" d="M150 42c10 10 8 20 0 20s-10-10 0-20z" fill="#ffb627"/></g>
+      <g class="candle" data-i="2"><rect x="185" y="70" width="10" height="36" rx="3" fill="#c3a6ff"/><path class="flame" d="M190 48c10 10 8 20 0 20s-10-10 0-20z" fill="#ffb627"/></g>
+    </svg>
+    <p id="wishMsg" class="wish"></p>
+  </section>
+
+  <!-- LETTER -->
+  <section class="section letter-wrap">
+    <div class="letter">
+      <h2 class="script">Sevgili Ikra,</h2>
+      <p id="letterText"></p>
+      <p class="sign">Sonsuza dek senin,<br><b id="from">Saad</b> 💕</p>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section class="section">
+    <h2 class="script">Seni sevmemin nedenleri</h2>
+    <p>Kartlara dokun 💗</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- MEMORIES -->
+  <section class="section">
+    <h2 class="script">Küçük anılarımız</h2>
+    <div class="gallery">
+      <figure><img src="images/ikra 5.jpeg" alt="" onerror="this.style.display='none'"><span>📷</span><figcaption>En güzel manzaram❤️</figcaption></figure>
+      <figure><img src="images/ikra 3.jpeg" alt="" onerror="this.style.display='none'"><span>📷</span><figcaption>En sevdiğim gülüşün🌸</figcaption></figure>
+      <figure><img src="images/ikra 4.jpeg" alt="" onerror="this.style.display='none'"><span>📷</span><figcaption>Biz, hep birlikte💕</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- SURPRISE -->
+  <section class="section">
+    <h2 class="script">Son bir sürpriz 🎁</h2>
+    <button class="btn" id="surprise">Hediyeni aç</button>
+    <p id="giftMsg" class="wish"></p>
+  </section>
+
+  <footer>Sadece senin için sevgiyle yapıldı, Ikra 💖<br><small id="year"></small></footer>
+</main>
+
+<canvas id="confetti"></canvas>
+<audio id="song" loop src="music/song.mp3.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
